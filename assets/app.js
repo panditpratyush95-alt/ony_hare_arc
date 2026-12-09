@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-download]').forEach(el=>el.addEventListener('click',()=>{const t=document.getElementById('toast');if(t){t.textContent='Your download is starting…';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}}));document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
